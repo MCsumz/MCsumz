@@ -1,6 +1,6 @@
 # MCsumz / Marcell
 
-**Remote Support Engineer** · hardware · systems · troubleshooting
+**IT Remote Support Engineer** · hardware · systems · troubleshooting
 
 Long-time PC builder and hands-on IT enthusiast. I like knowing what happens between the hardware, the operating system, and the application — and tracing where that chain breaks. My experience spans PC hardware, homelab infrastructure, self-hosted services, and native macOS tooling.
 
