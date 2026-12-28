@@ -17,7 +17,12 @@ Long-time PC builder with a homelab. I find where the chain between hardware, sy
 | **[macOS tools](https://github.com/MCsumz/macos-tools)** | Free "purgeable" disk space, fix Edge's DNS after sleep |
 | **[LiS Remastered FreeCam](https://github.com/MCsumz/LiS-Remastered-FreeCam)** | Free camera for Life is Strange Remastered, keyboard and Xbox controller |
 
-**Upstream:** [8 merged pull requests](https://github.com/cobanov/PS5LM/pulls?q=is%3Apr+author%3AMCsumz+is%3Amerged) in PS5LM, with [model tests](https://github.com/MCsumz/PS5LM-memfix/blob/main/docs/MODEL-TESTS.md) on a PS5 Fat and Pro, and [fixed automatic backups](https://github.com/earthonion/garlic-savemgr/pull/58) in the PS5 save manager Garlic SaveMgr.
+### Open source contributions
+
+| | |
+|---|---|
+| **[Garlic SaveMgr](https://github.com/earthonion/garlic-savemgr)** | Save manager for jailbroken PS5s. [2 merged pull requests](https://github.com/earthonion/garlic-savemgr/pulls?q=is%3Apr+author%3AMCsumz+is%3Amerged): fixed automatic backups, and an option to store them encrypted, decrypted or both, released in [v2.0.11](https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.11) |
+| **[PS5LM](https://github.com/cobanov/PS5LM)** | LLM server for jailbroken PS5s. [8 merged pull requests](https://github.com/cobanov/PS5LM/pulls?q=is%3Apr+author%3AMCsumz+is%3Amerged) and [model tests](https://github.com/MCsumz/PS5LM-memfix/blob/main/docs/MODEL-TESTS.md) on a PS5 Fat and Pro |
 
 ### Homelab
 
